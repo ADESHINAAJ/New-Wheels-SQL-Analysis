@@ -1,0 +1,21 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# SQL workbench / scratch
+*.bak
+*.tmp
+*.log
+
+# Python (in case any tooling gets added later)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Notebook checkpoints (if any analysis notebooks are added)
+.ipynb_checkpoints/
